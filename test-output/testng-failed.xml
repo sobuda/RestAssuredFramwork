@@ -7,6 +7,7 @@
         <methods>
           <include name="getAccessToken"/>
           <include name="getCode"/>
+          <include name="getGitHubUser"/>
           <include name="setup"/>
         </methods>
       </class> <!-- com.qa.api.githuboauth2.tests.OAUTHGithubTest -->

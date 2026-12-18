@@ -10,11 +10,13 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
+import com.qa.api.manager.ConfigManager;
+
 public class GitHubGetCodeFromURL {
 
 	public static String getCodeFromURL() {
 		
-		 String clientId = "Ov23lizqtxi5G5Rvw6Pa";
+		 String clientId = ConfigManager.get("clientid_github");
 	        String redirectUri = "https://example.com";
 
 	        String githubWeb = "https://" + "github.com";
@@ -26,8 +28,8 @@ public class GitHubGetCodeFromURL {
 	        driver.get(authUrl);
 
 	        // 2. Log in (or pause here to log in manually if 2FA is enabled)
-	        driver.findElement(By.id("login_field")).sendKeys("sobuda");
-	        driver.findElement(By.id("password")).sendKeys("Levoit1!");
+	        driver.findElement(By.id("login_field")).sendKeys(ConfigManager.get("github_username"));
+	        driver.findElement(By.id("password")).sendKeys(ConfigManager.get("github_psw"));
 	        driver.findElement(By.name("commit")).click();
 
 	        // 3. Wait for GitHub to redirect back to your redirect_uri with ?code=...

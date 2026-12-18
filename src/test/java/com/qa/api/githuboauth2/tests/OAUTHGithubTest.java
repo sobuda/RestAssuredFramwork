@@ -26,13 +26,13 @@ public class OAUTHGithubTest extends BaseTest{
 	
 	String authCode = null;
 	
-	@BeforeMethod
+	@BeforeMethod(onlyForGroups = "oauthFlow")
 	public void getCode() {
 		authCode = GitHubGetCodeFromURL.getCodeFromURL();
 		System.out.println(authCode) ;
 	}
 
-	@Test
+	@Test(groups = "oauthFlow")
 	public void getAccessToken() {
 		 accessToken = restClient.post(BASE_URL_GITHUB_OAUTH, ENDPOINT_GITHUB_ACCESS_TOKEN, clientId, clientSecret, authCode, redirectUri);
 		 System.out.println("Access Token: "+ accessToken);
