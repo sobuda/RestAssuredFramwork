@@ -1,0 +1,31 @@
+package com.qa.api.base;
+
+import org.testng.annotations.BeforeTest;
+
+import com.qa.api.client.RestClient;
+
+public class BaseTest {
+
+	protected RestClient restClient;
+
+	/** API BASE URLS */
+
+	protected final static String BASE_URL_GOREST = "https://gorest.co.in";
+	protected final static String BASE_URL_CONTACTS = "https://thinking-tester-contact-list.herokuapp.com";
+	protected final static String BASE_URL_GITHUB_OAUTH = "https://" + "github.com";
+	protected final static String BASE_URL_GITHUB_API = "https://" + "api." + "github.com";
+
+	protected final static String ENDPOINT_GOREST_USERS = "/public/v2/users";
+	protected final static String ENDPOINT_CONTACTS_LOGIN = "/users/login";
+	protected final static String ENDPOINT_CONTACTS = "/contacts";
+	protected final static String ENDPOINT_GITHUB_AUTHORIZE = "/login/oauth/authorize";
+	protected final static String ENDPOINT_GITHUB_ACCESS_TOKEN = "/login/oauth/access_token";
+	protected final static String ENDPOINT_GITHUB_USER = "/user";
+
+	
+	@BeforeTest
+	public void setup() {
+		restClient = new RestClient();
+	}
+
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-18T10:55:03 GMT" name="Default suite" finished-at="2026-12-18T10:55:49 GMT" duration-ms="46219">
+    <groups>
+    </groups>
+    <test started-at="2026-12-18T10:55:03 GMT" name="Default test" finished-at="2026-12-18T10:55:49 GMT" duration-ms="46219">
+      <class name="com.qa.api.githuboauth2.tests.OAUTHGithubTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.githuboauth2.tests.OAUTHGithubTest@f6efaab]" started-at="2026-12-18T10:55:03 GMT" name="setup" finished-at="2026-12-18T10:55:03 GMT" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="getCode()[pri:0, instance:com.qa.api.githuboauth2.tests.OAUTHGithubTest@f6efaab]" started-at="2026-12-18T10:55:03 GMT" name="getCode" finished-at="2026-12-18T10:55:26 GMT" duration-ms="23164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getCode -->
+        <test-method signature="getAccessToken()[pri:0, instance:com.qa.api.githuboauth2.tests.OAUTHGithubTest@f6efaab]" started-at="2026-12-18T10:55:26 GMT" name="getAccessToken" finished-at="2026-12-18T10:55:27 GMT" duration-ms="782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAccessToken -->
+        <test-method is-config="true" signature="getCode()[pri:0, instance:com.qa.api.githuboauth2.tests.OAUTHGithubTest@f6efaab]" started-at="2026-12-18T10:55:27 GMT" name="getCode" finished-at="2026-12-18T10:55:49 GMT" duration-ms="21871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getCode -->
+        <test-method signature="getGitHubUser()[pri:0, instance:com.qa.api.githuboauth2.tests.OAUTHGithubTest@f6efaab]" started-at="2026-12-18T10:55:49 GMT" name="getGitHubUser" finished-at="2026-12-18T10:55:49 GMT" duration-ms="364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getGitHubUser -->
+      </class> <!-- com.qa.api.githuboauth2.tests.OAUTHGithubTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

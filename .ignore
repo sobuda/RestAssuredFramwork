@@ -1,0 +1,22 @@
+# Credentials & environment files (CRITICAL for OAuth secrets!)
+config.properties
+secrets.properties
+.env
+
+# Compiled Java & build folders
+target/
+build/
+*.class
+*.jar
+
+# IDE files (IntelliJ / Eclipse / VS Code)
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.vscode/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
