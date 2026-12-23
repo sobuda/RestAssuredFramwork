@@ -138,11 +138,13 @@ public class RestClient {
 	}
 
 	public String  post(String baseUrl, String endPoint, String client_id, String client_secret,
-			String authcode,String redirect_uri) {
+			String authcode,String redirect_uri,String contentType) {
 
 		String access_token = RestAssured.given()
 	    .baseUri(baseUrl)
-	    .header("Accept", "application/json")  // Required so GitHub returns JSON
+//	    .header("Accept", "application/json") 
+//	    .contentType(contentType)
+	    .accept(contentType)  // Required so GitHub returns JSON
 	    .formParam("client_id", client_id)
 	    .formParam("client_secret", client_secret)
 	    .formParam("code", authcode)

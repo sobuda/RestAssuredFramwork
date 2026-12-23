@@ -14,6 +14,9 @@ public class BaseTest {
 	protected final static String BASE_URL_CONTACTS = "https://thinking-tester-contact-list.herokuapp.com";
 	protected final static String BASE_URL_GITHUB_OAUTH = "https://" + "github.com";
 	protected final static String BASE_URL_GITHUB_API = "https://" + "api." + "github.com";
+	protected final static String BASE_URL_FAKE_PRODUCTS_API = "https://fakestoreapi.com";
+
+	
 
 	protected final static String ENDPOINT_GOREST_USERS = "/public/v2/users";
 	protected final static String ENDPOINT_CONTACTS_LOGIN = "/users/login";
@@ -21,6 +24,7 @@ public class BaseTest {
 	protected final static String ENDPOINT_GITHUB_AUTHORIZE = "/login/oauth/authorize";
 	protected final static String ENDPOINT_GITHUB_ACCESS_TOKEN = "/login/oauth/access_token";
 	protected final static String ENDPOINT_GITHUB_USER = "/user";
+	protected final static String ENDPOINT_FAKE_PRODUCTS_API = "/products";
 
 	
 	@BeforeTest

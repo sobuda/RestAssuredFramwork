@@ -25,7 +25,7 @@ public class CreateUserTest extends BaseTest{
 		String name = StringUtils.createName();
 		String email = name.replaceAll("\\s+", "") + "@apiautomation.com";
 		
-		User user = new User(name, email, "female", "active");
+		User user = new User(null,name, email, "female", "active");
 		
 		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.BEARER_TOKEN,ContentType.JSON);
 		

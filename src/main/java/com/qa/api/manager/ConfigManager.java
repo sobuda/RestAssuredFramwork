@@ -23,7 +23,7 @@ public class ConfigManager {
 	
 	
 	public static String get(String key) {
-		return properties.getProperty(key);
+		return properties.getProperty(key).trim();
 	}
 	
 	

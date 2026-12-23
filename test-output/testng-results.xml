@@ -1,32 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-18T11:20:44 GMT" name="Default suite" finished-at="2026-12-18T11:21:10 GMT" duration-ms="25172">
+  <suite started-at="2026-12-23T23:50:08 GMT" name="Default suite" finished-at="2026-12-23T23:50:09 GMT" duration-ms="465">
     <groups>
-      <group name="oauthFlow">
-        <method signature="OAUTHGithubTest.getAccessToken()[pri:0, instance:com.qa.api.githuboauth2.tests.OAUTHGithubTest@f6efaab]" name="getAccessToken" class="com.qa.api.githuboauth2.tests.OAUTHGithubTest"/>
-      </group> <!-- oauthFlow -->
     </groups>
-    <test started-at="2026-12-18T11:20:44 GMT" name="Default test" finished-at="2026-12-18T11:21:10 GMT" duration-ms="25172">
-      <class name="com.qa.api.githuboauth2.tests.OAUTHGithubTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.githuboauth2.tests.OAUTHGithubTest@f6efaab]" started-at="2026-12-18T11:20:44 GMT" name="setup" finished-at="2026-12-18T11:20:44 GMT" duration-ms="28" status="PASS">
+    <test started-at="2026-12-23T23:50:08 GMT" name="Default test" finished-at="2026-12-23T23:50:09 GMT" duration-ms="465">
+      <class name="com.qa.api.products.tests.ProductAPITestWithJSONPath">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.products.tests.ProductAPITestWithJSONPath@130d63be]" started-at="2026-12-23T23:50:08 GMT" name="setup" finished-at="2026-12-23T23:50:08 GMT" duration-ms="30" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="getCode()[pri:0, instance:com.qa.api.githuboauth2.tests.OAUTHGithubTest@f6efaab]" started-at="2026-12-18T11:20:44 GMT" name="getCode" finished-at="2026-12-18T11:21:08 GMT" duration-ms="23577" status="PASS">
+        <test-method signature="getProductsTest()[pri:0, instance:com.qa.api.products.tests.ProductAPITestWithJSONPath@130d63be]" started-at="2026-12-23T23:50:08 GMT" name="getProductsTest" finished-at="2026-12-23T23:50:09 GMT" duration-ms="425" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- getCode -->
-        <test-method signature="getAccessToken()[pri:0, instance:com.qa.api.githuboauth2.tests.OAUTHGithubTest@f6efaab]" started-at="2026-12-18T11:21:08 GMT" name="getAccessToken" finished-at="2026-12-18T11:21:09 GMT" duration-ms="800" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- getAccessToken -->
-        <test-method signature="getGitHubUser()[pri:0, instance:com.qa.api.githuboauth2.tests.OAUTHGithubTest@f6efaab]" started-at="2026-12-18T11:21:09 GMT" name="getGitHubUser" finished-at="2026-12-18T11:21:10 GMT" duration-ms="750" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- getGitHubUser -->
-      </class> <!-- com.qa.api.githuboauth2.tests.OAUTHGithubTest -->
+        </test-method> <!-- getProductsTest -->
+      </class> <!-- com.qa.api.products.tests.ProductAPITestWithJSONPath -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
