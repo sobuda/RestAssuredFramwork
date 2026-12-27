@@ -29,7 +29,7 @@ public class UpdateUserTest extends BaseTest {
 		User user = User.builder().name(name).email(email).gender("female").status("active").build();
 
 		Response responsePost = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null,
-				AuthType.BEARER_TOKEN, ContentType.JSON);
+				AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 
 		Assert.assertEquals(responsePost.jsonPath().getString("name"), name);
 		Assert.assertEquals(responsePost.jsonPath().getString("email"), email);
@@ -43,7 +43,7 @@ public class UpdateUserTest extends BaseTest {
 		// 2. Get User Created
 
 		Response responseGet = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS + "/" + userID, null, null,
-				AuthType.BEARER_TOKEN, ContentType.JSON);
+				AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 		Assert.assertTrue(responseGet.statusLine().contains("OK"));
 		Assert.assertEquals(responseGet.jsonPath().getString("id"), userID);
 
@@ -56,7 +56,7 @@ public class UpdateUserTest extends BaseTest {
 		user.setStatus("inactive");
 
 		Response responsePut = restClient.put(BASE_URL_GOREST, ENDPOINT_GOREST_USERS + "/" + userID, user, null, null,
-				AuthType.BEARER_TOKEN, ContentType.JSON);
+				AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 
 		Assert.assertEquals(responsePut.jsonPath().getString("name"), upName);
 		Assert.assertEquals(responsePut.jsonPath().getString("status"), "inactive");
@@ -67,7 +67,7 @@ public class UpdateUserTest extends BaseTest {
 		// 4. Get User Created
 
 		responseGet = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS + "/" + userID, null, null,
-				AuthType.BEARER_TOKEN, ContentType.JSON);
+				AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 		Assert.assertTrue(responseGet.statusLine().contains("OK"));
 		Assert.assertEquals(responseGet.jsonPath().getString("id"), userID);
 

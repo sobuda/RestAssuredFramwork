@@ -32,7 +32,7 @@ public class DeleteUserTest extends BaseTest{
 					.build();
 
 		Response responsePost = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, 
-				user, null, null, AuthType.BEARER_TOKEN	, ContentType.JSON);
+				user, null, null, AuthType.GOREST_BEARER_TOKEN	, ContentType.JSON);
 		
 		Assert.assertEquals(responsePost.jsonPath().getString("name"), user.getName());
 		Assert.assertNotNull(responsePost.jsonPath().getString("id"));
@@ -46,7 +46,7 @@ public class DeleteUserTest extends BaseTest{
 //		2.Get User after create	
 		ChainTestListener.log("Get User GoRest API");
 		
-		Response responseGet = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS+"/"+userID, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		Response responseGet = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS+"/"+userID, null, null, AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 		
 		Assert.assertEquals(responseGet.jsonPath().getString("id"), userID);
 		Assert.assertTrue(responseGet.statusLine().contains("OK"));
@@ -55,7 +55,7 @@ public class DeleteUserTest extends BaseTest{
 //	    204
 //		No Content
 		
-		Response responseDel = restClient.delete(BASE_URL_GOREST, ENDPOINT_GOREST_USERS+"/"+userID, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		Response responseDel = restClient.delete(BASE_URL_GOREST, ENDPOINT_GOREST_USERS+"/"+userID, null, null, AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 		Assert.assertTrue(responseDel.statusLine().contains("No Content"));
 		ChainTestListener.log("Delete User ID : " +userID);
 		ChainTestListener.log(responseDel.statusLine());
@@ -65,7 +65,7 @@ public class DeleteUserTest extends BaseTest{
 //		Not Found
 //		 "message": "Resource not found"
 		
-		responseGet = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS+"/"+userID, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		responseGet = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS+"/"+userID, null, null, AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 		Assert.assertEquals(responseGet.statusCode(),404);
 		Assert.assertEquals(responseGet.jsonPath().getString("message"),"Resource not found");
 		ChainTestListener.log("Check if the user is deleted using GET Call");

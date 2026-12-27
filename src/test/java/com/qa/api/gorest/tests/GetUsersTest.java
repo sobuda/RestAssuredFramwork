@@ -29,7 +29,7 @@ public class GetUsersTest extends BaseTest{
 	@Test
 	public void getAllUsersTest() {
 	
-		Response response = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		Response response = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, null, null, AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 		Assert.assertTrue(response.statusLine().contains("OK"));
 	}
 	
@@ -43,7 +43,7 @@ public class GetUsersTest extends BaseTest{
 		queryParams.put("name", "priya");
 		queryParams.put("status", "inactive");
 		
-		Response response = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, queryParams, null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		Response response = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, queryParams, null, AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 		Assert.assertTrue(response.statusLine().contains("OK"));
 	}
 	
@@ -55,7 +55,7 @@ public class GetUsersTest extends BaseTest{
 		
 		String userID= "8671592";
 		
-		Response response = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS+"/"+userID, null,null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		Response response = restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS+"/"+userID, null,null, AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 		Assert.assertTrue(response.statusLine().contains("OK"));
 		Assert.assertEquals(response.jsonPath().getString("id"), userID);
 	}

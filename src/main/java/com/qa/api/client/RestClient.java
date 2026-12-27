@@ -41,8 +41,16 @@ public class RestClient {
 				.accept(contentType);
 
 		switch (authType) {
-		case BEARER_TOKEN:
-			request.header("Authorization", "Bearer " + ConfigManager.get("bearertoken"));
+		
+		case GOREST_BEARER_TOKEN:
+	        request.header("Authorization", "Bearer " + ConfigManager.get("gorest.bearertoken"));
+	        break;
+
+	    case CONTACTS_BEARER_TOKEN:
+	        request.header("Authorization", "Bearer " + ConfigManager.get("contacts.bearertoken"));
+	        break;
+		case GITHUB_BEARER_TOKEN:
+			request.header("Authorization", "Bearer " + ConfigManager.get("github.bearertoken"));
 			break;
 
 		case BASIC_AUTH:
@@ -57,7 +65,7 @@ public class RestClient {
 			break;
 
 		case NO_AUTH:
-			System.out.println("Uth Not Required");
+			System.out.println("Auth Not Required");
 			break;
 
 		default:

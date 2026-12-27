@@ -21,7 +21,7 @@ public class GetUserWithDeserializeTest extends BaseTest {
 		
 		User user = new User(null,RandomTestDataUtil.getRandomFirstName(), FakeDataUsingUUID.fakeEmail(), "female", "active");
 		
-		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.BEARER_TOKEN	, ContentType.JSON);
+		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.GOREST_BEARER_TOKEN	, ContentType.JSON);
 		
 		String userId = response.jsonPath().getString("id");
 		

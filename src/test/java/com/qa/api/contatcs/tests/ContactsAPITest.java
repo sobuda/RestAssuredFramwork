@@ -37,7 +37,7 @@ public class ContactsAPITest extends BaseTest{
 	@Test
 	public void getAllContacts() {
 		
-		restClient.get(BASE_URL_CONTACTS, ENDPOINT_CONTACTS, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		restClient.get(BASE_URL_CONTACTS, ENDPOINT_CONTACTS, null, null, AuthType.CONTACTS_BEARER_TOKEN, ContentType.JSON);
 	}
 	
 	@Test
@@ -57,7 +57,7 @@ public class ContactsAPITest extends BaseTest{
 		.country("Ireland")
 		.build();
 		
-		Response responsePost = restClient.post(BASE_URL_CONTACTS, ENDPOINT_CONTACTS, contact, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		Response responsePost = restClient.post(BASE_URL_CONTACTS, ENDPOINT_CONTACTS, contact, null, null, AuthType.CONTACTS_BEARER_TOKEN, ContentType.JSON);
 		Assert.assertEquals(responsePost.statusCode(),201);
 		
 		userID= responsePost.jsonPath().getString("_id");

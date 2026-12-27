@@ -1,7 +1,7 @@
 package com.qa.api.contatcs.tests;
 
 import org.testng.Assert;
-import org.testng.annotations.BeforeTest;
+import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
 import com.qa.api.base.BaseTest;
@@ -17,7 +17,7 @@ import io.restassured.response.Response;
 public class CreateUserTest extends BaseTest{
 	
 	private String tokenID;
-	@BeforeTest
+	@BeforeClass
 	public void getToken() {
 		
 		ContactsCredentials creds =ContactsCredentials.builder()
@@ -29,7 +29,7 @@ public class CreateUserTest extends BaseTest{
 		tokenID = response.jsonPath().getString("token");
 		System.out.println("token = "+tokenID);
 		
-		ConfigManager.set("bearertoken", tokenID);
+		ConfigManager.set("contacts.bearertoken", tokenID);
 		
 	}
 	
@@ -51,7 +51,7 @@ public class CreateUserTest extends BaseTest{
 		.country(RandomTestDataUtil.getRandomSupportedCountry())
 		.build();
 		
-		Response responsePost = restClient.post(BASE_URL_CONTACTS, ENDPOINT_CONTACTS, contact, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		Response responsePost = restClient.post(BASE_URL_CONTACTS, ENDPOINT_CONTACTS, contact, null, null, AuthType.CONTACTS_BEARER_TOKEN, ContentType.JSON);
 		Assert.assertEquals(responsePost.statusCode(),201);
 		
 		String userID= responsePost.jsonPath().getString("_id");

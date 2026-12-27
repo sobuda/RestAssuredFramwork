@@ -20,7 +20,7 @@ public class GoRestSchemaValidationTest extends BaseTest{
 		
 		ConfigManager.set("bearertoken", "gorest_z4GXC6p3YR8HUWQYJG8VQA3QxCynzkKyquhEnsoHmFS3D0nW9");
 		
-		Response response=restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		Response response=restClient.get(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, null, null, AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 		
 		Assert.assertTrue(SchemaValidator.validateSchema(response,"schema/getAllUsersSchema.json"));
 		
@@ -35,7 +35,7 @@ public class GoRestSchemaValidationTest extends BaseTest{
 		
 		User user = new User(null,name, email, "female", "active");
 
-		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
+		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.GOREST_BEARER_TOKEN, ContentType.JSON);
 		
 		Assert.assertTrue(SchemaValidator.validateSchema(response, "schema/createuserschema.json"));
 		

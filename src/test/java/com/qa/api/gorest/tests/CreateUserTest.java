@@ -34,7 +34,7 @@ public class CreateUserTest extends BaseTest{
 		
 		User user = new User(null,name, email, "female", "active");
 		
-		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.BEARER_TOKEN,ContentType.JSON);
+		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.GOREST_BEARER_TOKEN,ContentType.JSON);
 		
 		Assert.assertEquals(response.jsonPath().getString("name"), name);
 		Assert.assertEquals(response.jsonPath().getString("email"), email);
@@ -59,7 +59,7 @@ public class CreateUserTest extends BaseTest{
 	        }
 	        """.formatted(name, email);;
 		
-		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.BEARER_TOKEN,ContentType.JSON);
+		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.GOREST_BEARER_TOKEN,ContentType.JSON);
 		
 		Assert.assertEquals(response.jsonPath().getString("name"), name);
 		Assert.assertEquals(response.jsonPath().getString("email"), email);
@@ -100,7 +100,7 @@ public class CreateUserTest extends BaseTest{
         
         File jsonFile = new File("src/test/resources/jsons/user.json");
 		
-		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, jsonFile, null, null, AuthType.BEARER_TOKEN,ContentType.JSON);
+		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, jsonFile, null, null, AuthType.GOREST_BEARER_TOKEN,ContentType.JSON);
 		
 		Assert.assertEquals(response.jsonPath().getString("name"), name);
 		Assert.assertEquals(response.jsonPath().getString("email"), email);
@@ -128,7 +128,7 @@ public class CreateUserTest extends BaseTest{
 	public void createUserTestWithDataProvider(User user) {
 		
 		
-		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.BEARER_TOKEN,ContentType.JSON);
+		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.GOREST_BEARER_TOKEN,ContentType.JSON);
 		
 		Assert.assertEquals(response.jsonPath().getString("name"), user.getName());
 		Assert.assertEquals(response.jsonPath().getString("email"), user.getEmail());
@@ -149,7 +149,7 @@ public class CreateUserTest extends BaseTest{
 		
 		User user = new User(null, name, StringUtils.createName().replaceAll("\\s+", "") + "@apiautomation.com", gender, status);
 		
-		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.BEARER_TOKEN,ContentType.JSON);
+		Response response = restClient.post(BASE_URL_GOREST, ENDPOINT_GOREST_USERS, user, null, null, AuthType.GOREST_BEARER_TOKEN,ContentType.JSON);
 		
 		Assert.assertEquals(response.jsonPath().getString("name"), user.getName());
 		Assert.assertEquals(response.jsonPath().getString("email"), user.getEmail());
