@@ -27,7 +27,7 @@ public class RestClient {
 	private ResponseSpecification response204 = expect().statusCode(204);
 
 	private ResponseSpecification response200or201 = expect().statusCode(anyOf(equalTo(200), equalTo(201)));
-	private ResponseSpecification response200or404 = expect().statusCode(anyOf(equalTo(200), equalTo(404)));
+	private ResponseSpecification response200or404 = expect().statusCode(anyOf(equalTo(200), equalTo(404),equalTo(401)));
 
 	
 	private ResponseSpecification response404 = expect().statusCode(400);

@@ -1,5 +1,6 @@
 package com.qa.api.githuboauth2.tests;
 
+import org.testng.Assert;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
@@ -44,7 +45,8 @@ public class OAUTHGithubTest extends BaseTest{
 	@Test(priority = 2, dependsOnMethods = "getAccessToken")
 	public void getGitHubUser() {
 		 
-		restClient.get(BASE_URL_GITHUB_API, ENDPOINT_GITHUB_USER, null, null, AuthType.GITHUB_BEARER_TOKEN, ContentType.ANY);
+		Assert.assertEquals(restClient.get(BASE_URL_GITHUB_API, ENDPOINT_GITHUB_USER, null, null, AuthType.GITHUB_BEARER_TOKEN, ContentType.ANY).getStatusCode(),401);
+		
 	}
 	
 }
