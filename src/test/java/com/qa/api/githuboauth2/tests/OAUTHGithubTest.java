@@ -36,12 +36,12 @@ public class OAUTHGithubTest extends BaseTest{
 	public void getAccessToken() {
 		 accessToken = restClient.post(BASE_URL_GITHUB_OAUTH, ENDPOINT_GITHUB_ACCESS_TOKEN, clientId, clientSecret, authCode, redirectUri, "application/json");
 				 System.out.println("Access Token: "+ accessToken);
-		 ConfigManager.set("githiub.bearertoken", accessToken);
+		 ConfigManager.set("githhub.bearertoken", accessToken);
 		 
 		 
 	}
 	
-	@Test(priority=2)
+	@Test(priority = 2, dependsOnMethods = "getAccessToken")
 	public void getGitHubUser() {
 		 
 		restClient.get(BASE_URL_GITHUB_API, ENDPOINT_GITHUB_USER, null, null, AuthType.GITHUB_BEARER_TOKEN, ContentType.ANY);
