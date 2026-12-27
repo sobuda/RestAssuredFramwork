@@ -108,7 +108,7 @@ public class RestClient {
 	 * @return
 	 */
 
-	@Step("GET Call with baseURL: {0.baseUrl}")
+	@Step("GET Call with baseURL: {0}, endPoint: {1}")
 	public Response get(String baseUrl, String endPoint, Map<String, String> queryParams,
 			Map<String, String> pathParams, AuthType authType, ContentType contentType) {
 		RequestSpecification request = setUpRequest(baseUrl, authType, contentType);
