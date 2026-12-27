@@ -30,7 +30,7 @@ public class ContactsAPITest extends BaseTest{
 		tokenID = response.jsonPath().getString("token");
 		System.out.println("token = "+tokenID);
 		
-		ConfigManager.set("bearertoken", tokenID);
+		ConfigManager.set("contacts.bearertoken", tokenID);
 		
 	}
 	
