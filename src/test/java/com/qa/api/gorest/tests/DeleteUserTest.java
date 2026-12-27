@@ -21,7 +21,7 @@ public class DeleteUserTest extends BaseTest{
 		
 		String name = RandomTestDataUtil.getRandomFullName();
 		System.out.println("Name: " + name);
-		String email = name.replaceAll("\\s+", "")+"@gorest.com";
+		String email = name.replaceAll("\\s+", "")+ System.currentTimeMillis()+"@gorest.com";
 		System.out.println("Email: " + email);
 //		1.Create User
 		User user = User.builder()
