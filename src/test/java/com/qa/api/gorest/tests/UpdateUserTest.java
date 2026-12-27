@@ -23,7 +23,7 @@ public class UpdateUserTest extends BaseTest {
 		// 1. Create User
 		String name = RandomTestDataUtil.getRandomFullName();
 		System.out.println("Name: " + name+UUID.randomUUID().toString().substring(0, 8));
-		String email = name.replaceAll("\\s+", "")+"@gorest.com";
+		String email = name.replaceAll("\\s+", "")+ System.currentTimeMillis()+"@gorest.com";
 		System.out.println("Email: " + email);
 
 		User user = User.builder().name(name).email(email).gender("female").status("active").build();
