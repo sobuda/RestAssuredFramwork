@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [API Regression Test Suite]" guice-stage="DEVELOPMENT" verbose="4">
+  <test thread-count="5" name="Go Rest API Test - Get User(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.api.gorest.tests.GetUsersTest">
+        <methods>
+          <include name="getUsersWithQueryParamsTest"/>
+          <include name="getAllUsersTest"/>
+          <include name="setupAllureReport"/>
+          <include name="getSingleUserByIDTest"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.api.gorest.tests.GetUsersTest -->
+    </classes>
+  </test> <!-- Go Rest API Test - Get User(failed) -->
+  <test thread-count="5" name="Go Rest API Test - Update User(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.api.gorest.tests.UpdateUserTest">
+        <methods>
+          <include name="setupAllureReport"/>
+          <include name="setup"/>
+          <include name="updateUserTest"/>
+        </methods>
+      </class> <!-- com.qa.api.gorest.tests.UpdateUserTest -->
+    </classes>
+  </test> <!-- Go Rest API Test - Update User(failed) -->
+  <test thread-count="5" name="Go Rest API Test - Delete User(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.api.gorest.tests.DeleteUserTest">
+        <methods>
+          <include name="setupAllureReport"/>
+          <include name="deleteUserTest"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.api.gorest.tests.DeleteUserTest -->
+    </classes>
+  </test> <!-- Go Rest API Test - Delete User(failed) -->
+  <test thread-count="5" name="Product API Test - Get Product(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.api.products.tests.ProductApiTest">
+        <methods>
+          <include name="productAPITest"/>
+          <include name="setupAllureReport"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.api.products.tests.ProductApiTest -->
+    </classes>
+  </test> <!-- Product API Test - Get Product(failed) -->
+  <test thread-count="5" name="Product API Test - Get Product With Json Path(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.api.products.tests.ProductAPITestWithJSONPath">
+        <methods>
+          <include name="setupAllureReport"/>
+          <include name="setup"/>
+          <include name="getProductsTest"/>
+        </methods>
+      </class> <!-- com.qa.api.products.tests.ProductAPITestWithJSONPath -->
+    </classes>
+  </test> <!-- Product API Test - Get Product With Json Path(failed) -->
+  <test thread-count="5" name="Schema Test(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.api.schema.tests.GoRestSchemaValidationTest">
+        <methods>
+          <include name="getUsersSchemaTest"/>
+          <include name="setupAllureReport"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.api.schema.tests.GoRestSchemaValidationTest -->
+    </classes>
+  </test> <!-- Schema Test(failed) -->
+  <test thread-count="5" name="Locationq Xml Test(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.api.locationq.LocationqXMLTest">
+        <methods>
+          <include name="setupAllureReport"/>
+          <include name="locationqTest"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qa.api.locationq.LocationqXMLTest -->
+    </classes>
+  </test> <!-- Locationq Xml Test(failed) -->
+</suite> <!-- Failed suite [API Regression Test Suite] -->

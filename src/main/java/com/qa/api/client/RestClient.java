@@ -8,10 +8,12 @@ import java.io.File;
 import java.util.Base64;
 import java.util.Map;
 
+import com.aventstack.chaintest.plugins.ChainTestListener;
 import com.qa.api.constants.AuthType;
 import com.qa.api.exceptions.APIException;
 import com.qa.api.manager.ConfigManager;
 
+import io.qameta.allure.Step;
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
@@ -31,7 +33,10 @@ public class RestClient {
 	private ResponseSpecification response404 = expect().statusCode(400);
 
 	private RequestSpecification setUpRequest(String baseUrl, AuthType authType, ContentType contentType) {
-
+		
+		ChainTestListener.log("Base URl: "+baseUrl);
+		ChainTestListener.log("Base URl: "+authType.toString());
+		
 		RequestSpecification request = RestAssured.given().log().all().baseUri(baseUrl).contentType(contentType)
 				.accept(contentType);
 
@@ -75,6 +80,9 @@ public class RestClient {
 	private void applyParams(RequestSpecification request, Map<String, String> queryParams,
 			Map<String, String> pathParams) {
 
+		ChainTestListener.log("Query Params: "+queryParams);
+		ChainTestListener.log("Path Params: "+pathParams);
+		
 		if (queryParams != null) {
 			request.queryParams(queryParams);
 
@@ -100,6 +108,7 @@ public class RestClient {
 	 * @return
 	 */
 
+	@Step("GET Call with baseURL: {0.baseUrl}")
 	public Response get(String baseUrl, String endPoint, Map<String, String> queryParams,
 			Map<String, String> pathParams, AuthType authType, ContentType contentType) {
 		RequestSpecification request = setUpRequest(baseUrl, authType, contentType);
@@ -229,6 +238,16 @@ public class RestClient {
 
 		response.prettyPrint();
 		return response;
+	}
+
+
+	public ResponseSpecification getResponse201() {
+		return response201;
+	}
+
+
+	public void setResponse201(ResponseSpecification response201) {
+		this.response201 = response201;
 	}
 
 }

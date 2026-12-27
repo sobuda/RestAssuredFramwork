@@ -1,22 +1,59 @@
-# Credentials & environment files (CRITICAL for OAuth secrets!)
-config.properties
-secrets.properties
-.env
-
-# Compiled Java & build folders
-target/
+allure-results/
+test-output/
 build/
+
+##############################
+## Java
+##############################
+.mtj.tmp/
 *.class
 *.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+*.log
+##############################
+## Maven
+##############################
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+pom.xml.bak
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
 
-# IDE files (IntelliJ / Eclipse / VS Code)
+##############################
+## IntelliJ
+##############################
+out/
 .idea/
+.idea_modules/
 *.iml
+*.ipr
+*.iws
+##############################
+## Eclipse
+##############################
 .settings/
-.project
+bin/
+tmp/
+.metadata
 .classpath
-.vscode/
+.project
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.factorypath
 
-# OS-generated files
+## OS X
+##############################
 .DS_Store
-Thumbs.db

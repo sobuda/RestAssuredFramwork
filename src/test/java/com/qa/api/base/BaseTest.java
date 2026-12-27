@@ -1,9 +1,16 @@
 package com.qa.api.base;
 
+import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Listeners;
 
+import com.aventstack.chaintest.plugins.ChainTestListener;
 import com.qa.api.client.RestClient;
 
+import io.qameta.allure.restassured.AllureRestAssured;
+import io.restassured.RestAssured;
+
+@Listeners(ChainTestListener.class)
 public class BaseTest {
 
 	protected RestClient restClient;
@@ -15,6 +22,7 @@ public class BaseTest {
 	protected final static String BASE_URL_GITHUB_OAUTH = "https://" + "github.com";
 	protected final static String BASE_URL_GITHUB_API = "https://" + "api." + "github.com";
 	protected final static String BASE_URL_FAKE_PRODUCTS_API = "https://fakestoreapi.com";
+	protected final static String BASE_URL_LOCATIONQ_API = "https://us1.locationiq.com";
 
 	
 
@@ -25,11 +33,16 @@ public class BaseTest {
 	protected final static String ENDPOINT_GITHUB_ACCESS_TOKEN = "/login/oauth/access_token";
 	protected final static String ENDPOINT_GITHUB_USER = "/user";
 	protected final static String ENDPOINT_FAKE_PRODUCTS_API = "/products";
-
+	protected final static String ENDPOINT_LOCATIONQ_API = "/v1/search";
 	
 	@BeforeTest
 	public void setup() {
 		restClient = new RestClient();
 	}
 
+	
+	@BeforeSuite
+	public void setupAllureReport() {
+		RestAssured.filters(new AllureRestAssured());
+	}
 }

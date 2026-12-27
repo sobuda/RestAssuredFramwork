@@ -1,5 +1,7 @@
 package com.qa.api.gorest.tests;
 
+import java.util.UUID;
+
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
@@ -7,6 +9,7 @@ import com.qa.api.base.BaseTest;
 import com.qa.api.constants.AuthType;
 import com.qa.api.pojo.User;
 import com.qa.api.utils.FakeDataUsingUUID;
+import com.qa.api.utils.RandomTestDataUtil;
 import com.qa.api.utils.StringUtils;
 
 import io.restassured.http.ContentType;
@@ -18,9 +21,9 @@ public class UpdateUserTest extends BaseTest {
 	public void updateUserTest() {
 
 		// 1. Create User
-		String name = FakeDataUsingUUID.fakeName();
-		System.out.println("Name: " + name);
-		String email = FakeDataUsingUUID.fakeEmail();
+		String name = RandomTestDataUtil.getRandomFullName();
+		System.out.println("Name: " + name+UUID.randomUUID().toString().substring(0, 8));
+		String email = name.replaceAll("\\s+", "")+"@gorest.com";
 		System.out.println("Email: " + email);
 
 		User user = User.builder().name(name).email(email).gender("female").status("active").build();

@@ -1,0 +1,1 @@
+{"uuid":"5d4a6613-bf89-4f5b-8252-f57cc652096d","name":"Go Rest API Test - Create User","children":["863e9a53-2d3b-4af5-a75c-80b30b56cce3"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1798202922393,"stop":1798202922393}],"afters":[],"start":1798202922391,"stop":1798202922903}
