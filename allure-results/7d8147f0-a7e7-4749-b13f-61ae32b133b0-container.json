@@ -1,1 +1,0 @@
-{"uuid":"7d8147f0-a7e7-4749-b13f-61ae32b133b0","name":"Product API Test - Get Product","children":["1ccfe1f2-8a30-4043-8bf9-7d9aa33cc4e8"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1798208544381,"stop":1798208544381}],"afters":[],"start":1798208544381,"stop":1798208544711}

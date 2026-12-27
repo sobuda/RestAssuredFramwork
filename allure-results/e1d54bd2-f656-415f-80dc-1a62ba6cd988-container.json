@@ -1,1 +1,0 @@
-{"uuid":"e1d54bd2-f656-415f-80dc-1a62ba6cd988","name":"Default suite","children":["e4517ba3-5a87-441a-833c-145a455e8906"],"befores":[{"name":"setupAllureReport","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1798206501235,"stop":1798206501253}],"afters":[],"start":1798206501227,"stop":1798206503621}

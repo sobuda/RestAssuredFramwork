@@ -1,1 +1,0 @@
-{"uuid":"37c980ad-02b2-4f5b-9284-c2fa102d30be","name":"Go Rest API Test - Delete User","children":["4aaa484b-c0b0-4879-a759-9aba7e3f5924"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1798207010933,"stop":1798207010933}],"afters":[],"start":1798207010933,"stop":1798207011966}

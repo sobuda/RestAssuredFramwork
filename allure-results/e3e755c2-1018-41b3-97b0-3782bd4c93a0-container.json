@@ -1,1 +1,0 @@
-{"uuid":"e3e755c2-1018-41b3-97b0-3782bd4c93a0","name":"Go Rest API Test - Update User","children":["893f79a2-f6ad-4e0f-ae0b-b72edfc5b714"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1798202922906,"stop":1798202922906}],"afters":[],"start":1798202922905,"stop":1798202925350}

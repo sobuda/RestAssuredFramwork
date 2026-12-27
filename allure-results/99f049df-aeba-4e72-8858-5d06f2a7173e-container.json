@@ -1,1 +1,0 @@
-{"uuid":"99f049df-aeba-4e72-8858-5d06f2a7173e","name":"Product API Test - Get Product With Json Path","children":["e133d41b-305d-4825-bb36-e2d5ac9146b0"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1798202926825,"stop":1798202926825}],"afters":[],"start":1798202926825,"stop":1798202926903}
