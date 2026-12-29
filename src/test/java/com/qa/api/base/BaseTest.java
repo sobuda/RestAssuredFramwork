@@ -23,6 +23,8 @@ public class BaseTest {
 	protected final static String BASE_URL_GITHUB_API = "https://" + "api." + "github.com";
 	protected final static String BASE_URL_FAKE_PRODUCTS_API = "https://fakestoreapi.com";
 	protected final static String BASE_URL_LOCATIONQ_API = "https://us1.locationiq.com";
+	protected final static String BASE_URL_RESTFULBOOKER_API = "https://restful-booker.herokuapp.com";
+	
 
 	protected final static String ENDPOINT_GOREST_USERS = "/public/v2/users";
 	protected final static String ENDPOINT_CONTACTS_LOGIN = "/users/login";
@@ -32,6 +34,9 @@ public class BaseTest {
 	protected final static String ENDPOINT_GITHUB_USER = "/user";
 	protected final static String ENDPOINT_FAKE_PRODUCTS_API = "/products";
 	protected final static String ENDPOINT_LOCATIONQ_API = "/v1/search";
+	protected final static String ENDPOINT_RESTFULBOOKER_API = "/booking";
+
+	
 
 	@BeforeTest
 	public void setup() {
