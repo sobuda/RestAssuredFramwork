@@ -26,7 +26,7 @@ public class BasicAuthRestfulTest extends BaseTest{
 				.bookingdates(bookingdates)
 				.additionalneeds("Lunch").build();
 		
-		Response responsePost = restClient.post(BASE_URL_RESTFULBOOKER_API, ENDPOINT_RESTFULBOOKER_API, rest, null, null, AuthType.BASIC_AUTH, ContentType.JSON);
+		Response responsePost = restClient.post(BASE_URL_RESTFULBOOKER_API, ENDPOINT_RESTFULBOOKER_API, rest, null, null, AuthType.API_TOKEN, ContentType.JSON);
 		
 		
 		
