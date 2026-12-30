@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="API Regression Test Suite" verbose="4">
+
+
+	<listeners>
+		<!--<listener class-name="com.aventstack.chaintest.plugins.ChainTestListener" />--> 
+		
+	</listeners> 
+
+
+	<test name="Go Rest API Test - Get User">
+		<classes>
+			<class name="com.qa.api.gorest.tests.GetUsersTest" />
+		</classes>
+	</test>
+	
+	<test name="Schema Test">
+		<classes>
+			<class name="com.qa.api.schema.tests.GoRestSchemaValidationTest" />
+		</classes>
+	</test>
+	
+	</suite>	

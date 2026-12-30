@@ -182,7 +182,7 @@
 					<forkCount>1</forkCount>
 					<reuseForks>true</reuseForks>
 					<suiteXmlFiles>
-					 <!--<suiteXmlFile>src/test/resources/testrunners/testing_regression.xml</suiteXmlFile> -->
+					 <!--<suiteXmlFile>src/test/resources/testrunners/testng_regression.xml</suiteXmlFile> -->
 						<suiteXmlFile>${suiteXmlFile}</suiteXmlFile>
 					</suiteXmlFiles> 
 					
