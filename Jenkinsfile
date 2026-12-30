@@ -95,7 +95,7 @@ pipeline
             }
         }
         
-      /*  stage("Deploy to Stage"){
+        stage("Deploy to Stage"){
             steps{
                 echo("deploy to Stage")
             }
@@ -105,7 +105,8 @@ pipeline
             steps {
                 catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
                     git branch: 'main', url: 'https://github.com/sobuda/RestAssuredFramwork'
-                    sh "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_sanity.xml"
+                    sh 'rm -rf allure-results allure-report' 
+                    sh 'mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_sanity.xml'
                     
                 }
             }
@@ -122,7 +123,7 @@ pipeline
                                   reportName: 'HTML API Sanity ChainTest Report', 
                                   reportTitles: ''])
             }
-        }*/
+        }
         
         
         stage("Deploy to PROD"){
@@ -131,15 +132,16 @@ pipeline
             }
         }
         
-     /*   stage('Smoke API Automation Test on PROD') {
+        stage('Smoke API Automation Test on PROD') {
             steps {
                 catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
                     git branch: 'main', url: 'https://github.com/naveenanimation20/Jan2025APIFramework.git'
-                    sh "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_smoke.xml"
+                    sh 'rm -rf allure-results allure-report' 
+                    sh 'mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_smoke.xml'
                     
                 }
             }
-        }*/
+        }
         
         
     }
