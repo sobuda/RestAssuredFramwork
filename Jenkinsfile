@@ -39,7 +39,9 @@ pipeline
             steps {
                 catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
                     git branch: 'main', url: 'https://github.com/sobuda/RestAssuredFramwork'
-                    sh "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_sanity.xml"
+                    
+                    
+                    sh '''rm -rf allure-results allure-report "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_sanity.xml" '''
                  //bat "mvn clean test -D...."
                 }
             }
@@ -59,7 +61,7 @@ pipeline
             steps {
                 catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
                     git branch: 'main', url: 'https://github.com/sobuda/RestAssuredFramwork'
-                    sh "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_regression.xml"
+                    sh ''' rm -rf allure-results allure-report "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_regression.xml" '''
                     
                 }
             }
