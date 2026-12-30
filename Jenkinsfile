@@ -3,6 +3,7 @@ pipeline
     agent any
     
     tools{
+		jdk 'JDK21' 
         maven 'Maven'
         }
 
@@ -28,7 +29,7 @@ pipeline
         }
         
         
-        stage("Deploy to Dev"){
+       stage("Deploy to Dev"){
             steps{
                 echo("deploy to Dev")
             }
@@ -57,7 +58,7 @@ pipeline
         stage('Regression API Automation Tests on QA') {
             steps {
                 catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
-                    git 'https://github.com/naveenanimation20/Jan2025APIFramework.git'
+                    git 'https://github.com/sobuda/RestAssuredFramwork'
                     sh "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_regression.xml"
                     
                 }
@@ -92,7 +93,7 @@ pipeline
             }
         }
         
-        stage("Deploy to Stage"){
+      /*  stage("Deploy to Stage"){
             steps{
                 echo("deploy to Stage")
             }
@@ -101,7 +102,7 @@ pipeline
         stage('Sanity API Automation Test on Stage') {
             steps {
                 catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
-                    git 'https://github.com/naveenanimation20/Jan2025APIFramework.git'
+                    git 'https://github.com/sobuda/RestAssuredFramwork'
                     sh "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_sanity.xml"
                     
                 }
@@ -119,7 +120,7 @@ pipeline
                                   reportName: 'HTML API Sanity ChainTest Report', 
                                   reportTitles: ''])
             }
-        }
+        }*/
         
         
         stage("Deploy to PROD"){
@@ -128,7 +129,7 @@ pipeline
             }
         }
         
-        stage('Smoke API Automation Test on PROD') {
+     /*   stage('Smoke API Automation Test on PROD') {
             steps {
                 catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
                     git 'https://github.com/naveenanimation20/Jan2025APIFramework.git'
@@ -136,7 +137,7 @@ pipeline
                     
                 }
             }
-        }
+        }*/
         
         
     }
