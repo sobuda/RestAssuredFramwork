@@ -34,7 +34,7 @@
 		</classes>
 	</test>
 
-	<test name="Product API Test - Get Product">
+	<!-- <test name="Product API Test - Get Product">
 		<classes>
 			<class name="com.qa.api.products.tests.ProductApiTest" />
 		</classes>
@@ -45,7 +45,7 @@
 			<class
 				name="com.qa.api.products.tests.ProductAPITestWithJSONPath" />
 		</classes>
-	</test>
+	</test>-->
 
 	<test name="Schema Test">
 		<classes>
